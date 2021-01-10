@@ -1,0 +1,64 @@
+## Users
+
+| Column Name | Data Type | Details                                                            |
+|-------------|-----------|--------------------------------------------------------------------|
+| user_id     | int       | Not null. Index, primary key                                       |
+| email       | string    | Not null, index, unique, validate email type with helper method    |
+| first_name  | string    | Null ok                                                            |
+| last_name   | string    | Null ok                                                            |
+| username    | string    | Not null, index, unique, defaults to string before the @ of email. |
+| about       | string    | Null ok, 160 char limit                                            |
+| gender      | string    | limit 1. Options: male, female, non-binary                         |
+| location    | string    | Not null, index, foreign key                                       |
+| created_at  | timestamp |                                                                    |
+| updated_at  | timestamp |                                                                    |
+
+## Settings
+
+| Column Name | Data Type | Details                      |
+|-------------|-----------|------------------------------|
+| location_id | int       | Not null, index, primary key |
+| user_id     | int       | Not null, index, foreign key |
+| location    | string    | Not null, index              |
+| country     | string    | Not null                     |
+| language    | string    | Not null                     |
+| board_id.   | int       | Index, foreign key           |
+| created_at  | timestamp |                              |
+| updated_at  | timestamp |                              |
+
+## Pins
+
+| Column Name | Data Type | Details                      |
+|-------------|-----------|------------------------------|
+| pin_id      | int       | Not null, index, primary key |
+| pin_url     | string    | Not null, index              |
+| created_at  | timestamp |                              |
+| updated_at  | timestamp |                              |
+
+
+## Boards
+
+| Column Name | Data Type | Details                       |
+|-------------|-----------|-------------------------------|
+| board_id    | int       | Not null, index, primary key  |
+| user_id     | int       | Not null, unique, foreign key |
+| board_name  | string    | Not null, index               |
+| created_at  | timestamp |                               |
+| updated_at  | timestamp |                               |
+
+Associations - 
+* A board has one user
+
+## Joins Table - users <-> pins 
+
+| Column Name | Data Type | Details         |
+|-------------|-----------|-----------------|
+| user_id     | int       | Not null, index |
+| pin_id      | int       | Not null, index |
+| created_at  | timestamp |                 |
+| updated_at  | timestamp |                 |
+
+This is a joins table that facilitates a many to many relationship between pins and users.
+
+
+
