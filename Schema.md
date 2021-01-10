@@ -14,9 +14,10 @@
 | created_at      | timestamp |                                                                    |
 | updated_at      | timestamp |                                                                    |
 
-Associations - 
+Associations 
 * A user optionally has many boards
 * A user has many settings
+* A user has many pins and pins have many users. There is a joins table below to allow this. 
 
 ## Settings
 
@@ -43,6 +44,10 @@ Associations
 | created_at  | timestamp |                              |
 | updated_at  | timestamp |                              |
 
+Associations
+* Pins have many boards and boards have many pins. Joins table below.
+* Pins may have many users and users have many pins. Joins table below.
+
 ## Boards
 
 | Column Name | Data Type | Details                       |
@@ -55,6 +60,7 @@ Associations
 
 Associations - 
 * A board belongs to a user
+* A board has many pins and pins have many boards. Joins table below. 
 
 ## Joins Table - users <-> pins 
 
@@ -90,7 +96,4 @@ This is a joins table that facilitates a many-to-many relationship between board
 
 Associations
 * Follows table represents many-to-many relationship between users who follow other users, and users who have many followers
-
-
-
 
