@@ -2,7 +2,7 @@
 
 |   Column Name   | Data Type | Details                                                            |
 |-----------------|-----------|--------------------------------------------------------------------|
-| user_id         | int       | Not null. Index, primary key                                       |
+| id         | int       | Not null. Index, primary key                                       |
 | email           | string    | Not null, index, unique, validate email type with helper method    |
 | password_digest | string    | Not null                                                           |
 | session_token   | string    | Not null, index, unique                                            |
@@ -23,7 +23,7 @@ Associations
 
 | Column Name | Data Type | Details                      |
 |-------------|-----------|------------------------------|
-| settings_id | int       | Not null, index, primary key |
+| id | int       | Not null, index, primary key |
 | user_id     | int       | Not null, index, foreign key |
 | location    | string    | Not null, index              |
 | country     | string    | Not null                     |
@@ -39,7 +39,7 @@ Associations
 
 | Column Name | Data Type | Details                      |
 |-------------|-----------|------------------------------|
-| pin_id      | int       | Not null, index, primary key |
+| id      | int       | Not null, index, primary key |
 | pin_url     | string    | Not null, index              |
 | created_at  | timestamp |                              |
 | updated_at  | timestamp |                              |
@@ -52,7 +52,7 @@ Associations
 
 | Column Name | Data Type | Details                       |
 |-------------|-----------|-------------------------------|
-| board_id    | int       | Not null, index, primary key  |
+| id    | int       | Not null, index, primary key  |
 | user_id     | int       | Not null, unique, foreign key |
 | board_name  | string    | Not null, index               |
 | created_at  | timestamp |                               |
@@ -62,7 +62,7 @@ Associations -
 * A board belongs to a user
 * A board has many pins and pins have many boards. Joins table below. 
 
-## Joins Table - users <-> pins 
+## Joins Table - users_pins 
 
 | Column Name | Data Type | Details         |
 |-------------|-----------|-----------------|
@@ -73,10 +73,11 @@ Associations -
 
 This is a joins table that facilitates a many-to-many relationship between pins and users.
 
-## Joins Table - pins <-> boards
+## Joins Table - boards_pins
 
 | Column Name | Data Type | Details         |
 |-------------|-----------|-----------------|
+| id          | int.      | Not null, index, primary key |
 | pin_id      | int       | Not null, index |
 | board_id    | int       | Not null, index |
 | created_at  | timestamp |                 |
@@ -88,7 +89,7 @@ This is a joins table that facilitates a many-to-many relationship between board
 
 | Column Name     | Data Type | Details                      |
 |-----------------|-----------|------------------------------|
-| relationship_id | int       | Not null, index, primary key |
+| id | int       | Not null, index, primary key |
 | user_id         | int       | Not null, index, foreign key |
 | follower_id     | int       | Not null, index, foreign key |
 | created_at      | timestamp |                              |
