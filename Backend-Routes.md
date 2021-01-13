@@ -9,7 +9,7 @@
 * `PATCH /api/user/:id` - updates information about the user
 * `DELETE /api/users/:id` - deletes a user from the database
 
-****Nested `users` routes:
+**Nested `users` routes:**
 * `GET /api/users/:id/boards` - returns all boards saved by the wildcard user
 * `GET /api/users/:id/boards/:id` - returns a specific board saved by the wildcard user
 
