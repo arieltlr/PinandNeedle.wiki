@@ -4,7 +4,7 @@ Aside from the Splash landing page, the following components will render on ever
   * `NavigationComponent`
   * `SearchBar`
   * (Insert component)
-  * `AddPin`
+  * `PinForm`
   * `Footer` - `PinForm` and `Footer` will float on the right side of the page, over any content rendered by other components. 
 
 * `/`
