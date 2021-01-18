@@ -19,31 +19,31 @@
       - Pins saved by the user
       - Pins saved by the user are organized into groups called boards 
 4. Pins (2 days 1/26/21)
-  - Pins are images which house a link
-  - Pins can be saved, edited and deleted from the database (CRUD cycle)
-    - Saving a pin:
-      - user must select or create a board in order to save a pin
-      - pin is saved with boardId, and the pin will appear on the specified board
-  - Discover feed - essentially an index page for all pins in the database
-    - Shows list of links represented by images in a grid layout
-    - Image height varies, but widths are uniform
-    - Links at the top of the page for home, user profile, and search bar
-    - On hover users can see:
-      - Shortened version of the destination link
-      - Dropdown list of the users boards 
-      - Button to save the pin
-    - On click the pin takes up the whole screen
-      - Shortened version of the destination link
-      - Dropdown list of the users boards 
-      - Button to save the pin
-      - Description of the pin
-      - Option to follow the user who made the pin 
-      - If user clicks the image again there is a redirect to the link housed by the pin
+    - Pins are images which house a link
+    - Pins can be saved, edited and deleted from the database (CRUD cycle)
+      - Saving a pin:
+        - user must select or create a board in order to save a pin
+        - pin is saved with boardId, and the pin will appear on the specified board
+    - Discover feed - essentially an index page for all pins in the database
+      - Shows list of links represented by images in a grid layout
+      - Image height varies, but widths are uniform
+      - Links at the top of the page for home, user profile, and search bar
+      - On hover users can see:
+        - Shortened version of the destination link
+        - Dropdown list of the users boards 
+        - Button to save the pin
+      - On click the pin takes up the whole screen
+        - Shortened version of the destination link
+        - Dropdown list of the users boards 
+        - Button to save the pin
+        - Description of the pin
+        - Option to follow the user who made the pin 
+        - If user clicks the image again there is a redirect to the link housed by the pin
 5. Boards (1 day 1/28/21)
-  - Boards are containers for a subset of pins
-  - Boards can be saved, edited and deleted from the database (CRUD cycle)
-  - Users must create a board to save pins onto
-  - Board shows preview image of first 1-3 pins (if board has fewer than 3 images the board will only 0, 1 or 2 images)
+    - Boards are containers for a subset of pins
+    - Boards can be saved, edited and deleted from the database (CRUD cycle)
+    - Users must create a board to save pins onto
+    - Board shows preview image of first 1-3 pins (if board has fewer than 3 images the board will only 0, 1 or 2 images)
 6. Production README (.5 days 1/29/21)
 7. BONUS - Follows (1 day 1/29/21)
     - Users can follow other users
