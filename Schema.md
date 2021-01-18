@@ -11,14 +11,11 @@
 | `username`        | string    | Not null, index, unique, defaults to string before the @ of email. |
 | `about`           | string    | Null ok, 160 char limit                                            |
 | `gender`          | string    | limit 1. Options: male, female, non-binary                         |
-| `location`    | string    | index              |
+| `location`    | string    | index, unique in scope              |
 | `country`     | string    | Not null                     |
 | `language`    | string    | Not null                     |
 | `created_at`      | timestamp |                                                                    |
 | `updated_at`      | timestamp |                                                                    |
-
-Note
-* `user_id` and `session_token` is a unique combination of two columns
 
 Associations 
 * A user optionally has many boards
@@ -32,13 +29,12 @@ Associations
 | `id`      | int       | Not null, index, primary key |
 | `pin_url`     | string    | Not null, index              |
 | `description` | string    | limit 500                    |
-| `user_id`     | int       | index, foreign_key
+| `user_id`     | int       | index, foreign_key, unique in scope |
 | `created_at`  | timestamp |                              |
 | `updated_at`  | timestamp |                              |
 
 Note
 * description is limited in DB to 500 character, but the preview only shows first 50 characters
-* `id` and `user_id` is a unique combination of two columns
 
 Associations
 * Pin belongs to a user
@@ -50,7 +46,7 @@ Associations
 | Column Name | Data Type | Details                       |
 |-------------|-----------|-------------------------------|
 | `id`    | int       | Not null, index, primary key  |
-| `user_id`    | int       | Not null, unique, foreign key |
+| `user_id`    | int       | Not null, unique in scope, foreign key |
 | `board_name`  | string    | Not null, index               |
 | `description` | string    | limit 500                    |
 | `created_at`  | timestamp |                               |
@@ -58,7 +54,6 @@ Associations
 
 Note
 * description is limited in DB to 500 character, but the preview only shows first 50 characters
-* `id` and `user_id` is a unique combination of two columns
 
 Associations
 * A board belongs to a user
@@ -84,13 +79,10 @@ Note
 | Column Name     | Data Type | Details                      |
 |-----------------|-----------|------------------------------|
 | `id` | int       | Not null, index, primary key |
-| `user_id`         | int       | Not null, index, foreign key |
-| `follower_id`     | int       | Not null, index, foreign key |
+| `user_id`         | int       | Not null, index, foreign key, unique in scope |
+| `follower_id`     | int       | Not null, index, foreign key, unique in scope |
 | `created_at`      | timestamp |                              |
 | `updated_at`      | timestamp |                              |
-
-Note
-* `follower_id` and `user_id` is a unique combination of two columns
 
 Associations
 * Follows table represents many-to-many relationship between users who follow other users, and users who have many followers
