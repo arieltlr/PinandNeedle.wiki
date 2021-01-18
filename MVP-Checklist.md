@@ -11,7 +11,7 @@
     - Boards are containers for a subset of pins
     - Boards can be saved, edited and deleted from the database (CRUD cycle)
     - Users must create a board to save pins onto
-    - Board shows preview image of first 1-3 pins (if board has fewer than 3 images the board will only 0, 1 or 2 images)
+    - Board shows preview image of first 1-3 pins (if board has fewer than 3 images the board will show 0 (nothing saved yet), 1 or 2 images depending on number of pins)
 4. Pins (2 days 1/24/21)
     - Pins are images which house a link
     - Pins can be saved, edited and deleted from the database (CRUD cycle)
