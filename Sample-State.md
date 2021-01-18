@@ -10,6 +10,13 @@
                 lastName: "Chappel",
                 about: "I love to sew",
                 gender: "F",
+                location: 'New York',
+                language: 'English',
+                country: 'USA',
+                pins: [53],
+                boards: [15],
+                followers: [2],
+                following: [2]
 
             },
             2: {
@@ -20,37 +27,32 @@
                 lastName: "Johnson",
                 about: "Sewing is my life",
                 gender: "F",
-
-            },
-        },
-        settings: {
-            10: {
-                id: 10,
-                userId: 1,
-                location: "",
-                country: "United States",
-                language: "English",
-
-            },
-            11: {
-                id: 11,
-                userId: 2,
-                location: "",
-                country: "United States",
-                language: "English",
+                location: 'San Francisco',
+                language: 'English',
+                country: 'USA',
+                pins: [54],
+                boards: [16],
+                followers: [1],
+                following: [1]
 
             },
         },
         pins: {
             53: {
                 id: 53,
+                userId: 1,
+                boards: [15, 16],
                 pinUrl: "www.thisisaurl.com",
                 imgURL: "www.imageurl.com",
+                description: "The best resource ever!"
             },
             54: {
                 id: 54,
-                pinUrl: "www.thisisaurl.com",
-                imgURL: "www.imageurl.com",
+                userId: 1,
+                boards: [15],
+                pinUrl: "www.thisisaurlalso.com",
+                imgURL: "www.imageurlagain.com",
+                description: "How to sew your first pillow"
             },
         boards: {
             15: {
@@ -67,41 +69,10 @@
                 boardName: "Quarantine Knitting",
                 coverImage1: "www.image4url.com",
                 coverImage2: "www.image5url.com",
-                coverImage3: "www.image6url.com",
-            },
-        usersPins: {
-            21: {
-                id: 21,
-                PinId: 53,
-                userId: 1,
-            },
-            22: {
-                id: 22,
-                PinId: 54,
-                userId: 2,
-            },
-        boardsPins: {
-            33: {
-                id: 33,
-                PinId: 53,
-                boardId: 15,
-            },
-            34: {
-                id: 34,
-                PinId: 54,
-                boardId: 16,
-            },
-        follows: {
-            87: {
-                id: 87,
-                userId: 2,
-                followerId: 1,
-            },
-            88: {
-                id: 88,
-                userId: 1,
-                followerId: 2,
-            },
+                coverImage3: "www.imageurl.com",
+            }
+        }
+
     },
     ui: {
         loading: true/false,
@@ -114,5 +85,5 @@
         editProfile: ["Missed a spot!"],
         editSettings: ["Email is required"]
     },
-    session: { createUserId: 1}
+    session: { currentUser: 1}
 }
