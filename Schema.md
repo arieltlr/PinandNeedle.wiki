@@ -11,7 +11,7 @@
 | `username`        | string    | Not null, index, unique, defaults to string before the @ of email. |
 | `about`           | string    | Null ok, 160 char limit                                            |
 | `gender`          | string    | limit 1. Options: male, female, non-binary                         |
-| `location`    | string    | index, unique in scope to the user              |
+| `location`    | string    | index              |
 | `country`     | string    | Not null                     |
 | `language`    | string    | Not null                     |
 | `created_at`      | timestamp |                                                                    |
