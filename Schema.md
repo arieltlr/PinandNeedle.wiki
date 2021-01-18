@@ -47,7 +47,7 @@ Associations
 |-------------|-----------|-------------------------------|
 | `id`    | int       | Not null, index, primary key  |
 | `user_id`    | int       | Not null, unique in scope, foreign key |
-| `board_name`  | string    | Not null, index               |
+| `board_name`  | string    | Not null, index, unique in scope of `user_id`               |
 | `description` | string    | limit 500                    |
 | `created_at`  | timestamp |                               |
 | `updated_at`  | timestamp |                               |
