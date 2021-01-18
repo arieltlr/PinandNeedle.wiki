@@ -11,7 +11,7 @@
 | `username`        | string    | Not null, index, unique, defaults to string before the @ of email. |
 | `about`           | string    | Null ok, 160 char limit                                            |
 | `gender`          | string    | limit 1. Options: male, female, non-binary                         |
-| `location`    | string    | index, unique in scope              |
+| `location`    | string    | index, unique in scope to the user              |
 | `country`     | string    | Not null                     |
 | `language`    | string    | Not null                     |
 | `created_at`      | timestamp |                                                                    |
@@ -27,9 +27,9 @@ Associations
 | Column Name | Data Type | Details                      |
 |-------------|-----------|------------------------------|
 | `id`      | int       | Not null, index, primary key |
-| `pin_url`     | string    | Not null, index              |
+| `pin_url`     | string    | Not null              |
 | `description` | string    | limit 500                    |
-| `user_id`     | int       | index, foreign_key, unique in scope |
+| `user_id`     | int       | Not null |
 | `created_at`  | timestamp |                              |
 | `updated_at`  | timestamp |                              |
 
@@ -39,14 +39,13 @@ Note
 Associations
 * Pin belongs to a user
 * Pins have many boards and boards have many pins. Joins table below.
-* Pins may have many users and users have many pins. Joins table below.
 
 ## `boards`
 
 | Column Name | Data Type | Details                       |
 |-------------|-----------|-------------------------------|
 | `id`    | int       | Not null, index, primary key  |
-| `user_id`    | int       | Not null, unique in scope, foreign key |
+| `user_id`    | int       | Not null, foreign key, index |
 | `board_name`  | string    | Not null, index, unique in scope of `user_id`               |
 | `description` | string    | limit 500                    |
 | `created_at`  | timestamp |                               |
