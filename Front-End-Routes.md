@@ -24,11 +24,10 @@ Aside from the Splash landing page, the following components will render on ever
   * `BoardShow` - boards belonging to the specified user
   * `Follows`
 * `/user/:id/edit/profile`
-  * `EditProfileForm` - optional info about user
-  * `AccountNav` - pinterest includes a navigation with several different components related to profile like account settings, notifications, privacy and data, security. I am not planning to implement all of those features. I do plan to include the nav so it looks the same and break out profile information into two components - Edit Profile and Account Settings.
-* `/user/:id/edit/profile`
-  * `EditAccountForm` - optional info about user
-  * `AccountNav`
+  * `AccountNav` - pinterest includes a navigation with several different components related to profile like account settings, notifications, privacy and data, security. I am not planning to implement all of those features. I do plan to include the nav so it looks the same and break out profile information into two components - `EditProfileForm` and `AccountSettingsForm`, which are both from the `users` table, but broken out into two separate presentational components. 
+    * `EditProfileForm` 
+    * `AccountSettingsForm` 
+  
 
 
 
