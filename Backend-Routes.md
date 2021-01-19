@@ -3,7 +3,7 @@
 
 ## API Endpoint
 ### `users`
-* `GET /api/users` - I won't need this route because there is no index feature for users
+* `GET /api/users` - will use this backend route for search purposes: auto fill user names, search for all names starting with... etc
 * `GET /api/users/:id` - request sent with `userId`. `userId` determined by `ownProps.match.params.userId`. retrieves user information from db.  
 * `POST /api/users` - data: `user` info entered on account creation page. Creates a new user in the database.
 * `PATCH /api/user/:id` - data: `user`. updates information on the `users` table. 
@@ -17,7 +17,6 @@
 * `DELETE /api/pins/:id` - deletes a pin from the database
 
 ### `boards`
-* `GET /api/board` - data: `userId` - `userId is used to request all boards that belong to that `userId`
 * `GET /api/board/id` - data: `boardId`. Board show page. Retrieves data for a specific board 
 * `POST /api/boards/:id` - creates a new board
 * `PATCH /api/board/:id` - updates information about the board (name, description, cover photo)
